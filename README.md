@@ -10,7 +10,7 @@ a page-by-page transcription of every PDF, and links to the official files.
 <!-- generated:start -->
 **602 documents** (30 image, 416 PDF, 156 video) from **9 PURSUE releases**, 13 agencies, and 143 linked news articles.
 
-Full machine transcription of 14,121 PDF pages.
+Full machine transcription of 14,744 PDF pages.
 
 Newest release: Release 9 (2026-12-11). Data as of 2026-12-12.
 
