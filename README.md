@@ -12,7 +12,7 @@ a page-by-page transcription of every PDF, and links to the official files.
 
 Full machine transcription of 14,744 PDF pages.
 
-Newest release: Release 9 (2026-12-11). Data as of 2026-12-12.
+Newest release: Release 9 (2026-12-11). Data as of 2026-12-16.
 
 Cite: [doi.org/10.5281/zenodo.24141798](https://doi.org/10.5281/zenodo.24141798) (Zenodo, versioned archive).
 <!-- generated:end -->
